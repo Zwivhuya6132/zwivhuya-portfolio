@@ -1,6 +1,14 @@
 # Zwivhuya Portfolio
 
-The foundation for Zwivhuya's personal portfolio, built with React, Vite, JavaScript, and Tailwind CSS.
+Zwivhuya Davhana's personal portfolio, built with React, Vite, JavaScript, and Tailwind CSS. The site presents software development and test engineering experience in a responsive, accessible dark interface.
+
+## Features
+
+- Responsive single-page layout with mobile navigation
+- Reusable components and data-driven portfolio content
+- Motion with reduced-motion accessibility support
+- Recruiter-focused project, skills, and experience sections
+- Optimized Vite production build
 
 ## Prerequisites
 
@@ -51,3 +59,5 @@ src/
 ├── index.css     # Global styles and Tailwind import
 └── main.jsx      # Application entry point
 ```
+
+Portfolio copy, skills, projects, certification details, and social links are maintained in `src/data/index.js`.
