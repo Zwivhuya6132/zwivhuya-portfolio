@@ -7,53 +7,55 @@
 
 :root,
 :root[data-theme="dark"] {
-  --page: #0b1220;
-  --page-raised: #111827;
-  --card: #111827;
-  --surface: #1f2937;
-  --surface-glass: rgba(31, 41, 55, 0.72);
-  --surface-hover: #182234;
-  --text: #cbd4e1;
-  --text-strong: #f8fafc;
-  --text-muted: #a8b3c3;
-  --text-subtle: #7f8ca0;
+  --page: #0a1020;
+  --page-raised: #0f1729;
+  --card: #111b2e;
+  --surface: #18243a;
+  --surface-glass: rgba(17, 27, 46, 0.78);
+  --surface-hover: #16233a;
+  --text: #ced7e6;
+  --text-strong: #f4f7fb;
+  --text-muted: #9da9bd;
+  --text-subtle: #718097;
   --border: rgba(255, 255, 255, 0.1);
   --border-soft: rgba(255, 255, 255, 0.065);
-  --primary: #10b981;
-  --primary-strong: #059669;
-  --primary-soft: rgba(16, 185, 129, 0.12);
-  --secondary: #0f766e;
-  --highlight: #f59e0b;
-  --highlight-strong: #d97706;
-  --highlight-soft: rgba(245, 158, 11, 0.12);
+  --primary: #5b82f4;
+  --primary-strong: #7596f7;
+  --primary-soft: rgba(91, 130, 244, 0.12);
+  --secondary: #9687e8;
+  --secondary-soft: rgba(150, 135, 232, 0.11);
+  --highlight: #51b9d4;
+  --highlight-strong: #71c8de;
+  --highlight-soft: rgba(81, 185, 212, 0.1);
   --accent: var(--primary);
   --accent-strong: var(--primary-strong);
   --accent-soft: var(--primary-soft);
   --warm: var(--highlight);
-  --shadow: 0 24px 70px rgba(0, 0, 0, 0.3);
+  --shadow: 0 24px 70px rgba(2, 6, 23, 0.34);
   color-scheme: dark;
 }
 
 :root[data-theme="light"] {
-  --page: #f8fafc;
+  --page: #fbfaf8;
   --page-raised: #ffffff;
-  --card: #ffffff;
-  --surface: #eef2f7;
-  --surface-glass: rgba(255, 255, 255, 0.78);
+  --card: #f4f5f7;
+  --surface: #eceef2;
+  --surface-glass: rgba(255, 255, 255, 0.8);
   --surface-hover: #ffffff;
-  --text: #334155;
-  --text-strong: #0f172a;
-  --text-muted: #475569;
-  --text-subtle: #64748b;
-  --border: rgba(15, 23, 42, 0.12);
-  --border-soft: rgba(15, 23, 42, 0.075);
-  --primary: #10b981;
-  --primary-strong: #047857;
-  --primary-soft: rgba(16, 185, 129, 0.1);
-  --secondary: #0f766e;
-  --highlight: #f59e0b;
-  --highlight-strong: #d97706;
-  --highlight-soft: rgba(245, 158, 11, 0.12);
+  --text: #353842;
+  --text-strong: #191b22;
+  --text-muted: #555b68;
+  --text-subtle: #747b89;
+  --border: rgba(25, 27, 34, 0.12);
+  --border-soft: rgba(25, 27, 34, 0.075);
+  --primary: #3768dd;
+  --primary-strong: #2857c4;
+  --primary-soft: rgba(55, 104, 221, 0.09);
+  --secondary: #7868c8;
+  --secondary-soft: rgba(120, 104, 200, 0.09);
+  --highlight: #168ba8;
+  --highlight-strong: #0e718a;
+  --highlight-soft: rgba(22, 139, 168, 0.08);
   --accent: var(--primary);
   --accent-strong: var(--primary-strong);
   --accent-soft: var(--primary-soft);
@@ -219,7 +221,7 @@ a:hover .brand-mark { transform: rotate(-5deg); }
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.role-lockup i { color: var(--highlight); font-style: normal; }
+.role-lockup i { color: var(--secondary); font-style: normal; }
 .profile-placeholder {
   position: relative;
   display: grid;
@@ -257,6 +259,7 @@ a:hover .brand-mark { transform: rotate(-5deg); }
 .availability-card small { margin-top: 0.28rem; color: var(--text-subtle); font-size: 0.62rem; line-height: 1.45; }
 .profile-badges { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.6rem; }
 .profile-badges span { border: 1px solid var(--border-soft); border-radius: 999px; padding: 0.2rem 0.45rem; color: var(--primary); background: var(--primary-soft); font: 0.52rem var(--font-mono); }
+.profile-badges span:last-child { color: var(--secondary); background: var(--secondary-soft); }
 .status-dot { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 0.3rem color-mix(in srgb, #4ade80 15%, transparent); }
 
 .button-primary, .button-secondary, .button-ghost {
@@ -272,8 +275,8 @@ a:hover .brand-mark { transform: rotate(-5deg); }
   font-weight: 700;
   transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, color 180ms ease;
 }
-.button-primary { color: #0f172a; background: var(--highlight); box-shadow: 0 12px 28px color-mix(in srgb, var(--highlight) 18%, transparent); }
-.button-primary:hover { background: var(--highlight-strong); transform: translateY(-2px); }
+.button-primary { color: #ffffff; background: var(--primary); box-shadow: 0 12px 28px color-mix(in srgb, var(--primary) 20%, transparent); }
+.button-primary:hover { background: var(--primary-strong); transform: translateY(-2px); }
 .button-secondary { border-color: color-mix(in srgb, var(--primary) 34%, var(--border)); color: var(--primary); background: var(--primary-soft); }
 .button-ghost { border-color: transparent; color: var(--text-muted); background: transparent; }
 .button-secondary:hover, .button-ghost:hover { border-color: var(--primary); color: var(--primary-strong); background: var(--primary-soft); }
@@ -306,7 +309,7 @@ a:hover .brand-mark { transform: rotate(-5deg); }
 .timeline-item { position: relative; margin-bottom: 1.25rem; padding-left: 4rem; }
 .timeline-marker { position: absolute; top: 1.7rem; left: 0; display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border: 1px solid var(--border); border-radius: 50%; color: var(--accent); background: var(--page); font: 0.6rem var(--font-mono); }
 .current-badge, .status-badge {
-  border: 1px solid color-mix(in srgb, var(--highlight) 34%, transparent);
+  border: 1px solid color-mix(in srgb, var(--highlight) 30%, transparent);
   border-radius: 999px;
   padding: 0.25rem 0.6rem;
   color: var(--highlight);
@@ -322,7 +325,7 @@ a:hover .brand-mark { transform: rotate(-5deg); }
 .project-visual > span { color: color-mix(in srgb, var(--text-strong) 16%, transparent); font-size: 6rem; font-weight: 800; letter-spacing: -0.1em; }
 .project-window { position: absolute; right: 1.25rem; bottom: 1.25rem; display: flex; gap: 0.3rem; width: 5.5rem; height: 3.5rem; border: 1px solid var(--border); border-radius: 0.55rem; padding: 0.55rem; background: color-mix(in srgb, var(--page-raised) 86%, transparent); transform: rotate(-5deg); }
 .project-window i { width: 0.28rem; height: 0.28rem; border-radius: 50%; background: var(--text-subtle); }
-.status-badge { color: var(--highlight-strong); border-color: color-mix(in srgb, var(--highlight) 32%, var(--border)); background: var(--highlight-soft); white-space: nowrap; }
+.status-badge { color: var(--secondary); border-color: color-mix(in srgb, var(--secondary) 30%, var(--border)); background: var(--secondary-soft); white-space: nowrap; }
 .credential-card { position: relative; min-height: 12rem; border-radius: 1.15rem; padding: 1.4rem; }
 .credential-check { display: grid; width: 2.3rem; height: 2.3rem; place-items: center; border-radius: 0.75rem; color: var(--highlight-strong); background: var(--highlight-soft); }
 
