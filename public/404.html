@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var base = '/zwivhuya-portfolio/'
+        var requestedPath = window.location.pathname
+          .replace(/^\/zwivhuya-portfolio/, '')
+          .replace(/\/+$/, '') || '/'
+        var destination = base + '#' + requestedPath + window.location.search
+        window.location.replace(destination)
+      })()
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to the requested page...</p>
+  </body>
+</html>

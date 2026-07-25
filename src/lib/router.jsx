@@ -1,19 +1,24 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 
 const RouterContext = createContext(null)
+const baseUrl = import.meta.env.BASE_URL
 
 function normalizePath(path) {
-  const normalized = path.replace(/\/+$/, '')
-  return normalized || '/'
+  const normalized = path.replace(/^#/, '').replace(/\/+$/, '')
+  return normalized.startsWith('/') ? normalized || '/' : `/${normalized}`
+}
+
+function getHashPath() {
+  return normalizePath(window.location.hash.slice(1) || '/')
 }
 
 export function RouterProvider({ children }) {
-  const [path, setPath] = useState(() => normalizePath(window.location.pathname))
+  const [path, setPath] = useState(getHashPath)
 
   useEffect(() => {
-    const handlePopState = () => setPath(normalizePath(window.location.pathname))
-    window.addEventListener('popstate', handlePopState)
-    return () => window.removeEventListener('popstate', handlePopState)
+    const handleHashChange = () => setPath(getHashPath())
+    window.addEventListener('hashchange', handleHashChange)
+    return () => window.removeEventListener('hashchange', handleHashChange)
   }, [])
 
   const value = useMemo(() => ({
@@ -24,8 +29,7 @@ export function RouterProvider({ children }) {
         window.scrollTo({ top: 0, behavior: 'smooth' })
         return
       }
-      window.history.pushState({}, '', nextPath)
-      setPath(nextPath)
+      window.location.hash = nextPath
     },
   }), [path])
 
@@ -41,7 +45,7 @@ export function Link({ to, onClick, children, ...props }) {
 
   return (
     <a
-      href={to}
+      href={`${baseUrl}#${normalizePath(to)}`}
       onClick={(event) => {
         onClick?.(event)
         if (

@@ -43,3 +43,9 @@ src/
 ```
 
 Update portfolio content in `src/data/index.js`.
+
+## GitHub Pages
+
+The production site uses the `/zwivhuya-portfolio/` base path. Client-side pages use hash routing, and `public/404.html` redirects direct route requests to their refresh-safe hash equivalent.
+
+Pushes to `main` are built and deployed by `.github/workflows/deploy.yml`.
