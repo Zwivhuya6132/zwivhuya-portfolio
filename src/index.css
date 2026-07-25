@@ -208,18 +208,18 @@ a:hover .brand-mark { transform: rotate(-5deg); }
   mask-image: linear-gradient(to bottom, black, transparent 90%);
 }
 .hero-orb { background: color-mix(in srgb, var(--primary) 8%, transparent); filter: blur(100px); animation: drift 10s ease-in-out infinite alternate; }
-.role-switcher {
-  position: relative;
-  height: 2rem;
-  overflow: hidden;
+.role-lockup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
   color: var(--accent);
   font-family: var(--font-mono);
   font-size: clamp(0.9rem, 2vw, 1.1rem);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.role-switcher span { position: absolute; inset: 0 auto auto 0; animation: roleCycle 6s ease-in-out infinite; }
-.role-switcher span:nth-child(2) { animation-delay: -3s; }
+.role-lockup i { color: var(--highlight); font-style: normal; }
 .profile-placeholder {
   position: relative;
   display: grid;
@@ -244,6 +244,7 @@ a:hover .brand-mark { transform: rotate(-5deg); }
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  width: min(19rem, calc(100% - 1rem));
   border: 1px solid var(--border);
   border-radius: 1rem;
   padding: 0.85rem 1rem;
@@ -252,8 +253,10 @@ a:hover .brand-mark { transform: rotate(-5deg); }
   backdrop-filter: blur(14px);
 }
 .availability-card strong, .availability-card small { display: block; }
-.availability-card strong { color: var(--text-strong); font-size: 0.75rem; }
-.availability-card small { margin-top: 0.2rem; color: var(--text-subtle); font-size: 0.62rem; }
+.availability-card strong { color: var(--text-strong); font-size: 0.75rem; line-height: 1.35; }
+.availability-card small { margin-top: 0.28rem; color: var(--text-subtle); font-size: 0.62rem; line-height: 1.45; }
+.profile-badges { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.6rem; }
+.profile-badges span { border: 1px solid var(--border-soft); border-radius: 999px; padding: 0.2rem 0.45rem; color: var(--primary); background: var(--primary-soft); font: 0.52rem var(--font-mono); }
 .status-dot { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 0.3rem color-mix(in srgb, #4ade80 15%, transparent); }
 
 .button-primary, .button-secondary, .button-ghost {
@@ -354,7 +357,11 @@ a:hover .brand-mark { transform: rotate(-5deg); }
 .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 480px) {
-  .availability-card { right: -0.25rem; bottom: 1.25rem; }
+  .availability-card { right: 0.5rem; bottom: 1.25rem; align-items: flex-start; }
+  .availability-card .status-dot { margin-top: 0.2rem; }
+  .role-lockup { align-items: flex-start; gap: 0.35rem; line-height: 1.6; }
+  .role-lockup i { display: none; }
+  .role-lockup span { width: 100%; }
   .theme-subtle.ml-2 { width: 100%; margin-top: 0.4rem; margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -362,8 +369,3 @@ a:hover .brand-mark { transform: rotate(-5deg); }
   .reveal { opacity: 1; transform: none; }
 }
 @keyframes drift { from { transform: translate3d(0, -2%, 0) scale(0.95); } to { transform: translate3d(-10%, 8%, 0) scale(1.08); } }
-@keyframes roleCycle {
-  0%, 42% { opacity: 1; transform: translateY(0); }
-  50%, 92% { opacity: 0; transform: translateY(-100%); }
-  100% { opacity: 1; transform: translateY(0); }
-}

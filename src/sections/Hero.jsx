@@ -18,8 +18,9 @@ function Hero() {
               </h1>
             </Reveal>
             <Reveal delay={130}>
-              <div className="role-switcher mt-7" aria-label={profile.title}>
+              <div className="role-lockup mt-7" aria-label={profile.title}>
                 <span>Software Developer</span>
+                <i aria-hidden="true">|</i>
                 <span>Test Engineer</span>
               </div>
             </Reveal>
@@ -53,9 +54,13 @@ function Hero() {
             </div>
             <div className="availability-card">
               <span className="status-dot" />
-              <div>
-                <strong>{profile.currentRole}</strong>
-                <small>{profile.currentCompany}</small>
+              <div className="min-w-0">
+                <strong>Software Developer &amp; Test Engineer</strong>
+                <small>{profile.currentRole} at {profile.currentCompany}</small>
+                <div className="profile-badges">
+                  <span>Software Developer</span>
+                  <span>Test Engineer</span>
+                </div>
               </div>
             </div>
           </Reveal>

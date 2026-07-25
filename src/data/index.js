@@ -8,7 +8,7 @@ export const profile = {
   currentRole: 'Test Engineer I',
   currentCompany: 'Gaming Laboratories International',
   introduction:
-    'I build practical software and help teams release it with confidence. My work brings development, testing, compliance, and client needs together.',
+    'As a Software Developer and Test Engineer, I build practical software and help teams release it with confidence. My work brings development, testing, compliance, and client needs together.',
   about: [
     'I am a software developer and test engineer with hands-on experience in software development, manual testing, quality assurance, and practical web applications.',
     'I enjoy understanding the full product journey: what users need, how a solution should be built, where quality risks may hide, and what gives a team confidence to release.',
