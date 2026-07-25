@@ -16,18 +16,19 @@ export const profile = {
 }
 
 export const navigation = [
-  { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Education', href: '#education' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/about' },
+  { label: 'Projects', href: '/projects' },
+  { label: 'Experience', href: '/experience' },
+  { label: 'Certifications', href: '/certifications' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 export const highlights = [
-  { value: '2', label: 'Professional disciplines', detail: 'Development + testing' },
-  { value: '4', label: 'Career chapters', detail: 'Learning to delivery' },
-  { value: '4', label: 'Featured projects', detail: 'Products + QA work' },
+  { value: 'GLI', label: 'Current role', detail: 'Test Engineer I' },
+  { value: '6+', label: 'Years learning', detail: 'Technology + business' },
+  { value: '4', label: 'Projects built', detail: 'Products + QA work' },
+  { value: '4+', label: 'Certifications', detail: 'Testing + cloud' },
 ]
 
 export const skillGroups = [
@@ -62,6 +63,7 @@ export const experience = [
       'Work with compliance requirements, client expectations, and internal testing processes.',
       'Support urgent and field-based testing when required.',
     ],
+    technologies: ['Manual Testing', 'Compliance', 'Test Reporting', 'Quality Assurance'],
   },
   {
     role: 'Automation Intern / Software Tester',
@@ -74,6 +76,7 @@ export const experience = [
       'Worked with Selenium, Java, and established testing processes.',
       'Contributed to assessment-platform testing.',
     ],
+    technologies: ['Selenium', 'Java', 'Test Cases', 'Automation'],
   },
   {
     role: 'Systems Development Learner',
@@ -81,6 +84,7 @@ export const experience = [
     period: 'Dates to review',
     summary: 'Developed practical software development and testing skills across programming, databases, and web technologies.',
     points: ['Built a foundation in systems development.', 'Practised programming, databases, web technologies, and testing.'],
+    technologies: ['Programming', 'Databases', 'Web Development', 'Testing'],
   },
   {
     role: 'Full-Stack Web Development Learner',
@@ -88,6 +92,7 @@ export const experience = [
     period: 'Dates to review',
     summary: 'Built practical projects while learning the technologies behind modern full-stack web applications.',
     points: ['Worked with PHP, JavaScript, Python, MySQL, HTML, CSS, React, and Node.js.', 'Built practical web-development projects.'],
+    technologies: ['PHP', 'JavaScript', 'Python', 'React', 'Node.js'],
   },
 ]
 
@@ -99,6 +104,10 @@ export const projects = [
     status: 'In development',
     description: 'A marketplace designed to help local brands showcase products, reach customers, and grow through a shared digital platform.',
     tags: ['React', 'Java', 'Spring Boot', 'PHP', 'MySQL'],
+    categories: ['Web', 'Java', 'React', 'PHP'],
+    featured: true,
+    features: ['Local brand discovery', 'Product marketplace', 'Customer connection'],
+    lessons: 'Designing a platform around the needs of both sellers and customers requires clear domain boundaries and simple user journeys.',
   },
   {
     number: '02',
@@ -107,6 +116,10 @@ export const projects = [
     status: 'Built project',
     description: 'A PHP and MySQL online store with customer accounts, catalogue browsing, cart and wishlist flows, checkout, reviews, delivery tracking, and admin management.',
     tags: ['PHP', 'MySQL', 'JavaScript', 'E-commerce'],
+    categories: ['Web', 'PHP'],
+    featured: true,
+    features: ['Accounts and catalogue', 'Cart, wishlist, and checkout', 'Reviews, delivery, and admin tools'],
+    lessons: 'Full e-commerce flows sharpened my understanding of application state, relational data, and end-to-end customer journeys.',
   },
   {
     number: '03',
@@ -115,6 +128,10 @@ export const projects = [
     status: 'Tested product',
     description: 'Contributed testing and quality assurance to an online candidate-assessment platform with testing and proctoring capabilities, while respecting confidential product details.',
     tags: ['Manual Testing', 'Test Cases', 'Quality Assurance'],
+    categories: ['Testing'],
+    featured: true,
+    features: ['Candidate assessment', 'Proctoring workflows', 'Quality assurance contribution'],
+    lessons: 'Testing assessment workflows reinforced the importance of privacy, edge cases, and communicating quality without exposing confidential details.',
   },
   {
     number: '04',
@@ -123,6 +140,10 @@ export const projects = [
     status: 'Recent work',
     description: 'A modern, approachable web presence designed to help a cleaning-services business communicate its offer and make customer enquiries easier.',
     tags: ['Web Design', 'Responsive UI', 'JavaScript'],
+    categories: ['Web'],
+    featured: false,
+    features: ['Service presentation', 'Responsive experience', 'Clear enquiry journey'],
+    lessons: 'A focused business website succeeds when visual polish supports trust, clarity, and a direct path to contact.',
   },
 ]
 
@@ -155,3 +176,24 @@ export const contact = {
   heading: 'Have a role, project, or quality challenge in mind?',
   copy: 'The best way to reach me is through LinkedIn. You can also explore my public work and current projects on GitHub.',
 }
+
+export const values = [
+  { title: 'Quality is a team habit', copy: 'I treat quality as an everyday engineering decision, not a final checkpoint.' },
+  { title: 'Clarity creates momentum', copy: 'Clear requirements, useful documentation, and honest communication keep work moving.' },
+  { title: 'Build for real people', copy: 'The best technical solution is the one that reliably solves a genuine user need.' },
+  { title: 'Stay curious', copy: 'I learn by asking better questions, testing assumptions, and improving one iteration at a time.' },
+]
+
+export const strengths = [
+  'Balances development speed with quality risk',
+  'Communicates technical findings clearly',
+  'Comfortable across code, testing, and business context',
+  'Structured, dependable, and open to feedback',
+]
+
+export const faqs = [
+  { question: 'What roles are you open to?', answer: 'Software development, test engineering, quality assurance, and hybrid roles where building and validating products overlap.' },
+  { question: 'Are you available for project work?', answer: 'Yes. I am open to discussing focused web-development and quality-engineering projects with a clear scope and meaningful outcome.' },
+  { question: 'Where are you based?', answer: 'I am based in Johannesburg, South Africa, and open to conversations about suitable on-site, hybrid, or remote opportunities.' },
+  { question: 'What is the fastest way to reach you?', answer: 'LinkedIn is currently the best direct channel. The contact form is ready for a future email backend.' },
+]

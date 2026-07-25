@@ -1,63 +1,45 @@
-# Zwivhuya Portfolio
+# Zwivhuya Davhana — Personal Website
 
-Zwivhuya Davhana's personal portfolio, built with React, Vite, JavaScript, and Tailwind CSS. The site presents software development and test engineering experience in a responsive, accessible dark interface.
+A multi-page personal website for Software Developer and Test Engineer Zwivhuya Davhana. Built with React, Vite, JavaScript, and Tailwind CSS.
 
 ## Features
 
-- Responsive single-page layout with mobile navigation
-- Reusable components and data-driven portfolio content
-- Motion with reduced-motion accessibility support
-- Recruiter-focused project, skills, and experience sections
-- Optimized Vite production build
-
-## Prerequisites
-
-- Node.js 20.19 or newer
-- npm 10 or newer
+- Six client-side routes plus a custom 404 page
+- Responsive navigation, project search, and project filtering
+- Persistent light and dark themes
+- Page transitions, scroll reveals, loading animation, and progress indicator
+- Centralized career and project content
+- Accessible controls, focus states, and reduced-motion support
+- SEO, Open Graph, favicon, robots, and sitemap metadata
 
 ## Installation
 
-Install the project dependencies:
+Requires Node.js 20.19 or newer.
 
 ```bash
 npm install
-```
-
-## Development
-
-Start the Vite development server:
-
-```bash
 npm run dev
 ```
 
-Open the local URL shown in the terminal (usually `http://localhost:5173`).
-
-## Production build
-
-Create an optimized production build:
+## Production
 
 ```bash
 npm run build
-```
-
-Preview the production build locally:
-
-```bash
 npm run preview
 ```
 
-## Project structure
+## Structure
 
 ```text
 src/
-├── assets/       # Images, icons, and other static assets
-├── components/   # Reusable interface components
-├── data/         # Portfolio content and configuration
-├── sections/     # Page-level portfolio sections
-├── App.jsx       # Root application component
-├── index.css     # Global styles and Tailwind import
-└── main.jsx      # Application entry point
+|-- components/   Reusable interface and layout components
+|-- data/         Career, project, skill, and contact content
+|-- lib/          Lightweight client-side routing
+|-- pages/        Route-level page components
+|-- sections/     Shared navbar and footer
+|-- App.jsx       Application shell and route map
+|-- index.css     Theme tokens and component styles
+`-- main.jsx      Application entry point
 ```
 
-Portfolio copy, skills, projects, certification details, and social links are maintained in `src/data/index.js`.
+Update portfolio content in `src/data/index.js`.

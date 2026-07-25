@@ -1,0 +1,7 @@
+export { default as AboutPage } from './AboutPage.jsx'
+export { default as CertificationsPage } from './CertificationsPage.jsx'
+export { default as ContactPage } from './ContactPage.jsx'
+export { default as ExperiencePage } from './ExperiencePage.jsx'
+export { default as HomePage } from './HomePage.jsx'
+export { default as NotFoundPage } from './NotFoundPage.jsx'
+export { default as ProjectsPage } from './ProjectsPage.jsx'
