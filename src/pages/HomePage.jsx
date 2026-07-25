@@ -36,8 +36,15 @@ function HomePage() {
             </Reveal>
           </div>
           <Reveal delay={150} className="relative mx-auto w-full max-w-sm lg:ml-auto">
-            <div className="profile-placeholder" role="img" aria-label="Profile image placeholder for Zwivhuya Davhana">
-              <div className="profile-rings" /><span>{profile.initials}</span><p>Professional photo<br />coming soon</p>
+            <div className="profile-placeholder">
+              <img
+                className="profile-image"
+                src={`${import.meta.env.BASE_URL}${profile.image}`}
+                alt="Zwivhuya Davhana standing in a professional studio setting"
+                width="1086"
+                height="1450"
+                fetchPriority="high"
+              />
             </div>
             <div className="availability-card"><span className="status-dot" /><div><strong>Software Developer &amp; Test Engineer</strong><small>{profile.currentRole} at {profile.currentCompany}</small></div></div>
           </Reveal>

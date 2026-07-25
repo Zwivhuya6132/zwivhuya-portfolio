@@ -2,6 +2,7 @@
 export const profile = {
   name: 'Zwivhuya Davhana',
   initials: 'ZD',
+  image: 'images/zwivhuya-davhana.png',
   title: 'Software Developer | Test Engineer',
   location: 'Johannesburg, South Africa',
   availability: 'Open to meaningful opportunities',
@@ -13,6 +14,35 @@ export const profile = {
     'I am a software developer and test engineer with hands-on experience in software development, manual testing, quality assurance, and practical web applications.',
     'I enjoy understanding the full product journey: what users need, how a solution should be built, where quality risks may hide, and what gives a team confidence to release.',
   ],
+}
+
+export const aboutPage = {
+  label: 'About Me',
+  heading: 'Building reliable software with development and quality in mind.',
+  introduction:
+    'A closer look at my professional journey, the work I do, and the principles that guide how I build and test software.',
+  paragraphs: [
+    'I’m a Software Developer and Test Engineer based in Johannesburg, South Africa, with a passion for building reliable software and ensuring exceptional quality. My experience spans software development, manual testing, quality assurance, and automation, allowing me to understand the complete software development lifecycle—from designing and building applications to validating that they perform as expected.',
+    'Currently, I work as a Test Engineer I at Gaming Laboratories International (GLI), where I test gaming products against technical and regulatory requirements, create and execute test scenarios, document findings, and contribute to delivering high-quality, compliant software. This role has strengthened my analytical thinking, attention to detail, and ability to solve complex technical problems.',
+    'Before joining GLI, I gained valuable experience through roles at Inspired Testing, Dynamic DNA, and Sci-Bono Discovery Centre, where I developed practical skills in software development, testing, and modern web technologies. These experiences helped me build a strong foundation in both programming and quality engineering.',
+    'I enjoy creating practical web applications using technologies such as Java, Spring Boot, PHP, JavaScript, React, HTML, CSS, MySQL, and Node.js, while continuously expanding my knowledge in software testing and automation with tools like Selenium and TestNG.',
+    'I believe great software is not only built—it is carefully tested, refined, and continuously improved. Whether I’m developing a new application or validating an existing one, my goal is always the same: to deliver software that is reliable, user-friendly, and built to a high standard.',
+    'Outside of work, I enjoy learning new technologies, working on personal projects, improving my portfolio, reading technology content, and exploring ideas that help me grow professionally and personally.',
+  ],
+  highlights: [
+    'Software Developer and Test Engineer',
+    'Test Engineer I',
+    'Gaming Laboratories International',
+    'Inspired Testing',
+    'Dynamic DNA',
+    'Sci-Bono Discovery Centre',
+  ],
+  beliefs: [
+    'Build with purpose.',
+    'Test with precision.',
+    'Never stop learning.',
+  ],
+  technologies: ['Java', 'Spring Boot', 'PHP', 'JavaScript', 'React', 'MySQL', 'Node.js', 'Selenium', 'TestNG'],
 }
 
 export const navigation = [

@@ -1,37 +1,83 @@
-import { Container, CtaBanner, PageHero, Reveal, SectionHeading, Seo, Timeline } from '../components'
-import { experience, profile, strengths, values } from '../data'
+import { Container, PageHero, Reveal, Seo } from '../components'
+import { aboutPage, profile } from '../data'
+
+function HighlightedParagraph({ children }) {
+  const pattern = new RegExp(`(${aboutPage.highlights.join('|')})`, 'g')
+
+  return children.split(pattern).map((part, index) => (
+    aboutPage.highlights.includes(part)
+      ? <strong key={`${part}-${index}`}>{part}</strong>
+      : part
+  ))
+}
 
 function AboutPage() {
   return (
     <>
-      <Seo title="About" description="Learn about Zwivhuya Davhana’s professional story, values, strengths, and journey across software development and test engineering." />
-      <PageHero eyebrow="About me" title="I care about what we build—and whether people can rely on it." description="My perspective combines development curiosity, testing discipline, and an understanding of the business context around software." />
-      <section className="section-space">
-        <Container className="grid items-center gap-16 lg:grid-cols-[0.8fr_1.2fr]">
-          <Reveal><div className="about-photo" role="img" aria-label="Professional photo placeholder for Zwivhuya Davhana"><span>{profile.initials}</span><small>Professional photo placeholder</small></div></Reveal>
-          <Reveal delay={80}>
-            <p className="section-kicker">My story</p>
-            <h2 className="theme-heading mt-4 text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">From business thinking to full-stack development and software quality.</h2>
-            <div className="theme-muted mt-7 space-y-5 text-lg leading-8">{profile.about.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}<p>Today, I test gaming products against technical and regulatory requirements at Gaming Laboratories International, while continuing to grow as a software developer.</p></div>
+      <Seo
+        title="About"
+        description="Learn about Zwivhuya Davhana, a Software Developer and Test Engineer based in Johannesburg, South Africa."
+      />
+      <PageHero
+        eyebrow={aboutPage.label}
+        title={aboutPage.heading}
+        description={aboutPage.introduction}
+      />
+
+      <article className="section-space">
+        <Container className="grid items-start gap-14 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
+          <Reveal className="lg:sticky lg:top-28">
+            <div className="about-photo">
+              <img
+                src={`${import.meta.env.BASE_URL}${profile.image}`}
+                alt="Full-length professional portrait of Zwivhuya Davhana"
+                width="1086"
+                height="1450"
+                loading="lazy"
+              />
+            </div>
+            <div className="about-identity">
+              <strong>{profile.name}</strong>
+              <span>{profile.title}</span>
+              <small>{profile.location}</small>
+            </div>
           </Reveal>
+
+          <div className="about-copy">
+            {aboutPage.paragraphs.map((paragraph, index) => (
+              <Reveal key={paragraph} delay={Math.min(index * 50, 200)}>
+                <p><HighlightedParagraph>{paragraph}</HighlightedParagraph></p>
+              </Reveal>
+            ))}
+
+            <Reveal className="mt-10">
+              <p className="section-kicker">Technology summary</p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {aboutPage.technologies.map((technology) => (
+                  <span className="pill" key={technology}>{technology}</span>
+                ))}
+              </div>
+            </Reveal>
+          </div>
         </Container>
-      </section>
-      <section className="section-space section-tint">
+      </article>
+
+      <section className="section-space section-tint" aria-labelledby="beliefs-title">
         <Container>
-          <Reveal><SectionHeading eyebrow="Mission & values" title="Work that earns trust through clarity and care." description="These principles shape how I collaborate, make decisions, and measure good work." /></Reveal>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2">{values.map((value, index) => <Reveal key={value.title} delay={index * 60} className="value-card"><span>0{index + 1}</span><h3>{value.title}</h3><p>{value.copy}</p></Reveal>)}</div>
+          <Reveal>
+            <p className="section-kicker">Principles</p>
+            <h2 id="beliefs-title" className="theme-heading mt-4 text-4xl font-semibold tracking-[-0.045em] sm:text-5xl">What I Believe</h2>
+          </Reveal>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            {aboutPage.beliefs.map((belief, index) => (
+              <Reveal key={belief} delay={index * 70} className="belief-card">
+                <span>0{index + 1}</span>
+                <h3>{belief}</h3>
+              </Reveal>
+            ))}
+          </div>
         </Container>
       </section>
-      <section className="section-space">
-        <Container className="grid gap-12 lg:grid-cols-2">
-          <Reveal><SectionHeading eyebrow="Working style" title="Structured, collaborative, and grounded in the user." description="I like clear expectations, useful feedback, and enough curiosity to challenge the first answer." /></Reveal>
-          <div className="grid gap-3">{strengths.map((strength, index) => <Reveal key={strength} delay={index * 50} className="strength-row"><span>✓</span>{strength}</Reveal>)}</div>
-        </Container>
-      </section>
-      <section className="section-space section-tint">
-        <Container><Reveal><SectionHeading eyebrow="Journey" title="The path so far." /></Reveal><div className="mt-14"><Timeline items={experience} /></div></Container>
-      </section>
-      <CtaBanner title="Looking for someone who sees both code and quality?" />
     </>
   )
 }
