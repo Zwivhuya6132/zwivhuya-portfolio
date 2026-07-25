@@ -6,23 +6,28 @@ function Experience() {
     <section id="experience" className="section-space">
       <Container>
         <Reveal>
-          <SectionHeading eyebrow="03 / Experience" title="How I contribute across the delivery lifecycle." description="My experience combines implementation, validation, and the communication needed to keep software work moving." />
+          <SectionHeading eyebrow="03 / Experience" title="A career shaped by building, testing, and continuous learning." description="My journey has steadily connected technical development with the real-world discipline of software quality." />
         </Reveal>
-        <div className="relative mt-16">
-          <div className="absolute bottom-0 left-[1.15rem] top-0 w-px bg-gradient-to-b from-cyan-300/50 via-white/10 to-transparent lg:left-1/2" />
+        <div className="timeline mt-16">
           {experience.map((item, index) => (
-            <Reveal key={item.title} delay={index * 100} className={`relative mb-10 grid gap-8 pl-14 last:mb-0 lg:grid-cols-2 lg:pl-0 ${index % 2 ? 'lg:text-left' : 'lg:text-right'}`}>
-              <span className="absolute left-3 top-8 z-10 size-4 rounded-full border-4 border-[#070a10] bg-cyan-300 lg:left-1/2 lg:-translate-x-1/2" />
-              <div className={`${index % 2 ? 'lg:col-start-2 lg:pl-14' : 'lg:pr-14'}`}>
-                <article className="card p-7 sm:p-8">
-                  <p className="section-kicker">{item.eyebrow}</p>
-                  <h3 className="mt-4 text-2xl font-semibold text-white">{item.title}</h3>
-                  <p className="mt-4 leading-7 text-slate-400">{item.description}</p>
-                  <ul className={`mt-6 flex flex-wrap gap-2 ${index % 2 ? '' : 'lg:justify-end'}`}>
-                    {item.points.map((point) => <li key={point} className="pill">{point}</li>)}
-                  </ul>
-                </article>
-              </div>
+            <Reveal key={`${item.company}-${item.role}`} delay={index * 80} className="timeline-item">
+              <div className="timeline-marker"><span>{String(index + 1).padStart(2, '0')}</span></div>
+              <article className="card p-7 sm:p-9">
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-3">
+                      <h3 className="theme-heading text-xl font-semibold sm:text-2xl">{item.role}</h3>
+                      {item.current && <span className="current-badge">Current</span>}
+                    </div>
+                    <p className="accent-text mt-2 font-medium">{item.company}</p>
+                  </div>
+                  <time className="theme-subtle shrink-0 font-mono text-xs uppercase tracking-wider">{item.period}</time>
+                </div>
+                <p className="theme-muted mt-5 max-w-3xl leading-7">{item.summary}</p>
+                <ul className="theme-muted mt-6 grid gap-3 text-sm leading-6 sm:grid-cols-2">
+                  {item.points.map((point) => <li key={point} className="bullet-item">{point}</li>)}
+                </ul>
+              </article>
             </Reveal>
           ))}
         </div>

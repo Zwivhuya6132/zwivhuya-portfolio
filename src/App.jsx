@@ -9,6 +9,7 @@ import {
   Projects,
   Skills,
 } from './sections'
+import { ScrollToTop } from './components'
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <ScrollToTop />
     </>
   )
 }

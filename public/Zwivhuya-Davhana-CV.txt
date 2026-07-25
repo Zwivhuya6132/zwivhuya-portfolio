@@ -1,0 +1,33 @@
+ZWIVHUYA DAVHANA
+Software Developer | Test Engineer
+Johannesburg, South Africa
+
+PROFILE
+Software developer and test engineer with experience in software development,
+manual testing, quality assurance, and building practical web applications.
+
+CURRENT ROLE
+Test Engineer I — Gaming Laboratories International
+April 2025 — Present
+
+CORE SKILLS
+Testing: Manual Testing, Functional Testing, Regression Testing, Test Case Design,
+Defect Reporting, Software Quality Assurance, API Testing, Selenium, TestNG.
+
+Development: Java, Spring Boot, PHP, JavaScript, React, HTML, CSS, Bootstrap,
+MySQL, and Node.js.
+
+Tools: Git, GitHub, VS Code, IntelliJ IDEA, Maven, and XAMPP.
+
+CERTIFICATIONS
+ISTQB CTFL Foundation
+NQF Level 4 Systems Development
+Microsoft Azure Data Fundamentals (DP-900)
+Microsoft Azure Fundamentals (AZ-900)
+
+ONLINE
+LinkedIn: https://www.linkedin.com/in/zwivhuya-davhana-474210161/
+GitHub: https://github.com/Zwivhuya6132
+
+Note: This concise portfolio CV is intended as an editable interim download.
+Please contact Zwivhuya on LinkedIn for the latest complete CV.

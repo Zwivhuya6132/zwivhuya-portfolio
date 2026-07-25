@@ -4,11 +4,11 @@ function SectionHeading({ eyebrow, title, description, align = 'left' }) {
   return (
     <div className={centered ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'}>
       <p className="section-kicker">{eyebrow}</p>
-      <h2 className="mt-4 text-balance text-3xl font-semibold tracking-[-0.04em] text-white sm:text-4xl lg:text-5xl">
+      <h2 className="theme-heading mt-4 text-balance text-3xl font-semibold tracking-[-0.04em] sm:text-4xl lg:text-5xl">
         {title}
       </h2>
       {description && (
-        <p className="mt-5 text-pretty text-base leading-8 text-slate-400 sm:text-lg">
+        <p className="theme-muted mt-5 text-pretty text-base leading-8 sm:text-lg">
           {description}
         </p>
       )}
