@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('portfolio-theme')
+          var systemTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+          var theme = savedTheme || systemTheme
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
+    <meta
+      name="description"
+      content="Zwivhuya Davhana is a Software Developer and Test Engineer focused on building reliable digital experiences."
+    />
+    <meta name="theme-color" content="#0B1020" />
+    <meta property="og:title" content="Zwivhuya Davhana | Software Developer & Test Engineer" />
+    <meta property="og:description" content="A complete personal website showcasing software development, test engineering, projects, experience, and credentials." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Zwivhuya Davhana" />
+    <meta name="twitter:description" content="Software Developer and Test Engineer creating dependable digital products." />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <title>Zwivhuya Davhana | Software Developer &amp; Test Engineer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zwivhuya6132.github.io/zwivhuya-portfolio/sitemap.xml
