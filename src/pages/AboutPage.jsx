@@ -27,9 +27,14 @@ function AboutPage() {
       <article className="section-space">
         <Container className="grid items-start gap-14 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
           <Reveal className="lg:sticky lg:top-28">
-            <div className="about-photo" role="img" aria-label="Professional photo placeholder for Zwivhuya Davhana">
-              <span>{profile.initials}</span>
-              <small>Professional photo placeholder</small>
+            <div className="about-photo">
+              <img
+                src={`${import.meta.env.BASE_URL}${profile.image}`}
+                alt="Full-length professional portrait of Zwivhuya Davhana"
+                width="1086"
+                height="1450"
+                loading="lazy"
+              />
             </div>
             <div className="about-identity">
               <strong>{profile.name}</strong>

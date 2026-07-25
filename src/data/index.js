@@ -2,6 +2,7 @@
 export const profile = {
   name: 'Zwivhuya Davhana',
   initials: 'ZD',
+  image: 'images/zwivhuya-davhana.png',
   title: 'Software Developer | Test Engineer',
   location: 'Johannesburg, South Africa',
   availability: 'Open to meaningful opportunities',
