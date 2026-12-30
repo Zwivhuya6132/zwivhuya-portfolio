@@ -1,87 +1,77 @@
-import { useEffect, useState } from 'react'
-import { Container, Icon } from '../components'
-import { navigation, profile, socialLinks } from '../data'
+import { useEffect, useRef, useState } from 'react'
+import { Brand, Container, Icon } from '../components'
+import { navigation } from '../data'
 import { Link, useRouter } from '../lib/router'
 
 function Navbar() {
   const { path } = useRouter()
   const [isOpen, setIsOpen] = useState(false)
-  const [isScrolled, setIsScrolled] = useState(false)
-  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'dark')
-
-  useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 24)
-    handleScroll()
-    window.addEventListener('scroll', handleScroll, { passive: true })
-    return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme)
+  const toggle = useRef(null)
+  const header = useRef(null)
+  const previous = useRef(path)
 
   useEffect(() => {
     setIsOpen(false)
-    window.scrollTo({ top: 0 })
+    if (previous.current !== path) {
+      window.scrollTo({ top: 0, behavior: 'instant' })
+      document.getElementById('main-content').focus({ preventScroll: true })
+      previous.current = path
+    }
   }, [path])
 
   useEffect(() => {
-    document.body.style.overflow = isOpen ? 'hidden' : ''
-    return () => { document.body.style.overflow = '' }
+    if (!isOpen) return
+    function onKey(event) {
+      if (event.key === 'Escape') {
+        setIsOpen(false)
+        toggle.current.focus()
+      }
+    }
+    function onOutside(event) {
+      if (!header.current.contains(event.target)) setIsOpen(false)
+    }
+    document.addEventListener('keydown', onKey)
+    document.addEventListener('pointerdown', onOutside)
+    document.addEventListener('focusin', onOutside)
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      document.removeEventListener('pointerdown', onOutside)
+      document.removeEventListener('focusin', onOutside)
+    }
   }, [isOpen])
 
-  const toggleTheme = () => {
-    const nextTheme = theme === 'dark' ? 'light' : 'dark'
+  const nextTheme = theme === 'dark' ? 'light' : 'dark'
+  function toggleTheme() {
     document.documentElement.dataset.theme = nextTheme
-    document.documentElement.style.colorScheme = nextTheme
-    try { localStorage.setItem('portfolio-theme', nextTheme) } catch { /* Theme still changes. */ }
+    try { localStorage.setItem('portfolio-theme', nextTheme) } catch { /* Storage may be disabled. */ }
     setTheme(nextTheme)
   }
 
+  const links = navigation.map(item => (
+    <Link to={item.href} key={item.href} aria-current={path === item.href ? 'page' : undefined}
+      onClick={() => setIsOpen(false)}>{item.label}</Link>
+  ))
+
   return (
-    <header className={`site-header ${isScrolled || isOpen ? 'is-scrolled' : ''}`}>
-      <Container className="flex h-20 items-center justify-between gap-4">
-        <Link to="/" className="group flex shrink-0 items-center gap-3">
-          <span className="brand-mark">{profile.initials}</span>
-          <span className="theme-heading hidden text-sm font-semibold tracking-wide xl:block">{profile.name}</span>
-        </Link>
-
-        <nav aria-label="Primary navigation" className="hidden items-center gap-5 lg:flex">
-          {navigation.map((item) => (
-            <Link key={item.href} className={`nav-link ${path === item.href ? 'is-active' : ''}`} to={item.href}>{item.label}</Link>
-          ))}
-        </nav>
-
-        <div className="flex items-center gap-2">
-          {socialLinks.map((link) => (
-            <a key={link.label} className="icon-button hidden 2xl:grid" href={link.href} target="_blank" rel="noreferrer" aria-label={`Visit ${link.label}`}>
-              <Icon name={link.icon} />
-            </a>
-          ))}
-          <button type="button" className="icon-button" aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} onClick={toggleTheme}>
-            <Icon name={theme === 'dark' ? 'sun' : 'moon'} />
+    <header className="masthead" ref={header}>
+      <Container className="navbar">
+        <Brand />
+        <nav aria-label="Primary" className="desktop-nav">{links}</nav>
+        <div className="nav-actions">
+          <button type="button" className="icon-btn" aria-label={`Switch to ${nextTheme} mode`} onClick={toggleTheme}>
+            <Icon name={nextTheme === 'dark' ? 'moon' : 'sun'} />
           </button>
-          <a className="nav-cv hidden sm:inline-flex" href="Zwivhuya-Davhana-CV.txt" download>
-            <Icon name="download" className="size-4" /> Download CV
-          </a>
-          <button type="button" className="icon-button lg:hidden" aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={isOpen} onClick={() => setIsOpen((current) => !current)}>
-            <span className="relative block h-4 w-5">
-              <span className={`menu-line top-0 ${isOpen ? 'translate-y-2 rotate-45' : ''}`} />
-              <span className={`menu-line top-2 ${isOpen ? 'opacity-0' : ''}`} />
-              <span className={`menu-line top-4 ${isOpen ? '-translate-y-2 -rotate-45' : ''}`} />
-            </span>
+          <Link className="btn btn-ink talk" to="/contact" onClick={() => setIsOpen(false)}>
+            Let’s talk <Icon name="diagonal" className="size-4" />
+          </Link>
+          <button type="button" ref={toggle} className="icon-btn menu" aria-expanded={isOpen}
+            aria-label={isOpen ? 'Close menu' : 'Open menu'} aria-controls="mobile-nav" onClick={() => setIsOpen(!isOpen)}>
+            <Icon name={isOpen ? 'close' : 'menu'} className="size-6" />
           </button>
         </div>
       </Container>
-
-      <nav aria-label="Mobile navigation" className={`mobile-nav lg:hidden ${isOpen ? 'is-open' : ''}`}>
-        <Container className="flex flex-col py-5">
-          {navigation.map((item, index) => (
-            <Link key={item.href} className="mobile-nav-link" to={item.href}>
-              {item.label}<span>0{index + 1}</span>
-            </Link>
-          ))}
-          <div className="mt-5 flex gap-3">
-            {socialLinks.map((link) => <a key={link.label} className="button-secondary flex-1" href={link.href} target="_blank" rel="noreferrer"><Icon name={link.icon} />{link.label}</a>)}
-          </div>
-        </Container>
-      </nav>
+      <nav id="mobile-nav" aria-label="Mobile" hidden={!isOpen}><Container>{links}</Container></nav>
     </header>
   )
 }

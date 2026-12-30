@@ -9,7 +9,7 @@ function normalizePath(path) {
 }
 
 function getHashPath() {
-  return normalizePath(window.location.hash.slice(1) || '/')
+  return normalizePath(window.location.hash.slice(1).split('?')[0] || '/')
 }
 
 export function RouterProvider({ children }) {
@@ -26,7 +26,7 @@ export function RouterProvider({ children }) {
     navigate(to) {
       const nextPath = normalizePath(to)
       if (nextPath === path) {
-        window.scrollTo({ top: 0, behavior: 'smooth' })
+        window.scrollTo({ top: 0 })
         return
       }
       window.location.hash = nextPath

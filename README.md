@@ -5,10 +5,10 @@ A multi-page personal website for Software Developer and Test Engineer Zwivhuya 
 ## Features
 
 - Six client-side routes plus a custom 404 page
-- Responsive navigation, project search, and project filtering
+- Responsive navigation, project search, category filters, and keyboard-accessible project dialogs
 - Persistent light and dark themes
-- Page transitions, scroll reveals, loading animation, and progress indicator
-- Centralized career and project content
+- Locally hosted fonts, SVG project covers, scroll reveals and progress indicator
+- Centralized career and project content and a downloadable PDF CV
 - Accessible controls, focus states, and reduced-motion support
 - SEO, Open Graph, favicon, robots, and sitemap metadata
 
@@ -42,7 +42,16 @@ src/
 `-- main.jsx      Application entry point
 ```
 
-Update portfolio content in `src/data/index.js`.
+Update portfolio content in `src/data/index.js`. Keep both versions of the CV in `public/` in sync with career changes.
+
+The homepage SVG frames the existing studio photo using a custom path. If you replace the image, adjust the path in `src/components/Portrait.jsx` to match. The About page displays the full photograph. The contact page links directly to LinkedIn and needs no backend.
+
+## Checks before publishing
+
+- Test each route on desktop and mobile, toggle the theme, and reload to check persistence.
+- Search by technology, filter by category, clear an empty result and open each project. Check that Escape closes the dialog and restores focus.
+- Download the CV and check the professional profile links. Confirm that private projects have no admin or repository links.
+- Run `npm ci` and `npm run build` to reproduce the Pages build.
 
 ## GitHub Pages
 

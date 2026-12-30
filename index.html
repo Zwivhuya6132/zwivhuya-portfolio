@@ -7,12 +7,9 @@
       (function () {
         try {
           var savedTheme = localStorage.getItem('portfolio-theme')
-          var systemTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
-          var theme = savedTheme || systemTheme
-          document.documentElement.dataset.theme = theme
-          document.documentElement.style.colorScheme = theme
+          document.documentElement.dataset.theme = savedTheme === 'dark' ? 'dark' : 'light'
         } catch (error) {
-          document.documentElement.dataset.theme = 'dark'
+          document.documentElement.dataset.theme = 'light'
         }
       })()
     </script>
@@ -20,9 +17,10 @@
       name="description"
       content="Zwivhuya Davhana is a Software Developer and Test Engineer focused on building reliable digital experiences."
     />
-    <meta name="theme-color" content="#0B1020" />
+    <meta name="theme-color" content="#faf9f6" />
     <meta property="og:title" content="Zwivhuya Davhana | Software Developer & Test Engineer" />
-    <meta property="og:description" content="A complete personal website showcasing software development, test engineering, projects, experience, and credentials." />
+    <meta property="og:description" content="Johannesburg-based software developer and ISTQB-certified tester. Explore my projects, experience and CV." />
+    <meta property="og:image" content="https://zwivhuya6132.github.io/zwivhuya-portfolio/images/zwivhuya-davhana.png" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Zwivhuya Davhana" />

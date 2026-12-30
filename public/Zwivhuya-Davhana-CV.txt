@@ -1,33 +1,46 @@
-ZWIVHUYA DAVHANA
-Software Developer | Test Engineer
+Zwivhuya Davhana
+Software Developer & Test Engineer
 Johannesburg, South Africa
 
-PROFILE
-Software developer and test engineer with experience in software development,
-manual testing, quality assurance, and building practical web applications.
-
-CURRENT ROLE
-Test Engineer I — Gaming Laboratories International
-April 2025 — Present
-
-CORE SKILLS
-Testing: Manual Testing, Functional Testing, Regression Testing, Test Case Design,
-Defect Reporting, Software Quality Assurance, API Testing, Selenium, TestNG.
-
-Development: Java, Spring Boot, PHP, JavaScript, React, HTML, CSS, Bootstrap,
-MySQL, and Node.js.
-
-Tools: Git, GitHub, VS Code, IntelliJ IDEA, Maven, and XAMPP.
-
-CERTIFICATIONS
-ISTQB CTFL Foundation
-NQF Level 4 Systems Development
-Microsoft Azure Data Fundamentals (DP-900)
-Microsoft Azure Fundamentals (AZ-900)
-
-ONLINE
 LinkedIn: https://www.linkedin.com/in/zwivhuya-davhana-474210161/
 GitHub: https://github.com/Zwivhuya6132
+Portfolio: https://zwivhuya6132.github.io/zwivhuya-portfolio/
 
-Note: This concise portfolio CV is intended as an editable interim download.
-Please contact Zwivhuya on LinkedIn for the latest complete CV.
+I build web and mobile apps for retailers, landlords and tenants. As an ISTQB-certified tester, I’ve worked on gaming compliance, test automation and candidate assessment software.
+
+EXPERIENCE
+Test Engineer I | Gaming Laboratories International | 2025 - 2026
+Tested iGaming and land-based games against technical and regulatory requirements. Designed and ran test scenarios, documented defects and prepared reports for compliance reviews.
+
+Software Tester & Automation Intern | Inspired Testing | 2023 - 2025
+Wrote manual test cases and automated browser checks with Java and Selenium. Tested candidate assessments on HiredByInspired and developed new features in Node.js.
+
+Systems Development Learner | Dynamic DNA | 2023 - 2024
+Practised programming, database design and software testing on web projects.
+
+Full-Stack Web Development Learner | Sci-Bono Discovery Centre
+Built web applications with PHP, JavaScript, React and MySQL.
+
+SELECTED PROJECTS
+TheeLocalGuy | PHP, MySQL, JavaScript
+Built a marketplace for local brands. Vendors manage product listings, while shoppers browse across brands, add items to a basket and check out.
+
+StayEase | Flutter, Dart
+Developed a rental app preview for tenants to compare homes and save favourites. Landlords can draft listings with photos, rent and amenities.
+
+The Word Inventory | PHP, MySQL, JavaScript
+Created a tool for staff to reserve garments by size and colour, track embroidery and printing, and record payments and deliveries for each order.
+
+TECHNICAL SKILLS
+Testing: Manual, functional, regression and API testing, test case design, Selenium, TestNG
+Development: Java, Spring Boot, PHP, JavaScript, React, Node.js, Flutter, Dart, MySQL
+Tools: Git, GitHub, Maven, IntelliJ IDEA, VS Code
+
+CERTIFICATIONS
+ISTQB Certified Tester Foundation Level (CTFL) | SASTQB | Apr 2024
+Azure Fundamentals (AZ-900) and Azure Data Fundamentals (DP-900) | Microsoft | May 2024
+Systems Development, NQF Level 4 | Dynamic DNA
+
+EDUCATION
+Advanced Diploma in Business Management | University of Johannesburg | 2023 - 2024
+Diploma in Small Business Management | University of Johannesburg | 2018 - 2022

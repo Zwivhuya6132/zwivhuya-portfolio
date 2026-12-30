@@ -11,12 +11,14 @@ function ScrollToTop() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
+  if (!visible) return null
+
   return (
     <button
       type="button"
-      className={`scroll-top ${visible ? 'is-visible' : ''}`}
+      className="scroll-top"
       aria-label="Scroll back to top"
-      onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+      onClick={() => window.scrollTo({ top: 0 })}
     >
       <Icon name="chevronUp" className="size-5" />
     </button>
