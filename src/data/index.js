@@ -3,7 +3,7 @@ export const profile = {
   name: 'Zwivhuya Davhana',
   image: 'images/zwivhuya-davhana.png',
   title: 'Software Developer & Test Engineer',
-  location: 'Johannesburg, South Africa',
+  location: 'Roodepoort, South Africa',
   availability: 'Open to opportunities',
   introduction: 'I build web and mobile apps for local businesses and test software for online stores and the gaming industry.',
   cv: 'Zwivhuya-Davhana-CV.pdf',
@@ -25,15 +25,15 @@ export const socialLinks = [
 export const skillGroups = [
   {
     title: 'Testing & automation',
-    skills: ['Functional testing', 'Regression testing', 'API testing', 'Selenium', 'TestNG', 'Test design', 'Defect reporting'],
+    skills: ['Functional testing', 'Regression testing', 'API testing', 'Selenium', 'TestNG', 'Postman', 'Cypress', 'JUnit', 'Jest', 'Test design', 'Defect reporting'],
   },
   {
     title: 'Web & mobile development',
-    skills: ['PHP', 'Java', 'Spring Boot', 'JavaScript', 'React', 'Node.js', 'HTML', 'CSS', 'Flutter', 'Dart'],
+    skills: ['PHP', 'Java', 'C++', 'C#', 'Python', 'Spring Boot', 'JavaScript', 'React', 'Node.js', 'HTML', 'CSS', 'Flutter', 'Dart'],
   },
   {
     title: 'Data & tools',
-    skills: ['MySQL', 'MariaDB', 'Supabase', 'Git', 'GitHub', 'Maven', 'IntelliJ IDEA', 'VS Code'],
+    skills: ['SQL', 'PostgreSQL', 'MongoDB', 'Jira', 'MySQL', 'MariaDB', 'Supabase', 'Git', 'GitHub', 'Maven', 'IntelliJ IDEA', 'VS Code'],
   },
 ]
 
@@ -41,19 +41,19 @@ export const experience = [
   {
     role: 'Test Engineer I',
     company: 'Gaming Laboratories International',
-    period: '2025 – 2026',
-    summary: 'I tested online and land-based gaming products against technical and regulatory requirements.',
+    period: 'Apr 2025 – Present',
+    summary: 'I test iGaming software and land-based gaming systems against technical and regulatory requirements.',
     points: [
-      'Turned requirements into test scenarios and recorded the expected and actual behaviour.',
-      'Documented defects, supporting evidence and findings for clients and compliance reviews.',
+      'Run functional, regression and compliance tests, including equipment checks in casinos.',
+      'Investigate defects and record the steps, evidence and results for compliance reviews.',
     ],
     technologies: ['iGaming', 'Manual testing', 'Compliance', 'Test reporting'],
   },
   {
-    role: 'Software Tester & Automation Intern',
+    role: 'Automation Tester',
     company: 'Inspired Testing',
-    period: '2023 – 2025',
-    summary: 'I worked on manual and automated tests and contributed to the HiredByInspired assessment platform.',
+    period: 'Sep 2021 – Mar 2025',
+    summary: 'I developed and ran automated tests for the GIT SQA and C&R projects during my placement at Telesure Holdings.',
     points: [
       'Wrote and ran functional test cases and automated browser checks with Java and Selenium.',
       'Helped develop and test candidate assessment features and worked with developers to reproduce issues.',
@@ -63,13 +63,14 @@ export const experience = [
   {
     role: 'Systems Development Learner',
     company: 'Dynamic DNA',
-    period: '2023 – 2024',
+    period: 'Sep 2023 – Aug 2024',
     summary: 'I worked through the software development cycle, from writing application logic to testing how it handled stored data.',
     technologies: ['Programming', 'Databases', 'Software testing'],
   },
   {
     role: 'Full-Stack Web Development Learner',
     company: 'Sci-Bono Discovery Centre',
+    period: 'Feb 2021 – Jun 2022',
     summary: 'I built web applications that connected browser interfaces to server-side code and relational databases.',
     technologies: ['PHP', 'JavaScript', 'React', 'MySQL'],
   },
@@ -78,6 +79,11 @@ export const experience = [
 export const projects = [
   {
     id: 'marketplace',
+    screens: [
+      { file: 'marketplace.webp', label: 'Storefront', alt: 'Homepage with featured South African brands and shopping categories.' },
+      { file: 'catalogue.webp', label: 'Product catalogue', alt: 'Clothing and accessories with category, brand and price filters.' },
+      { file: 'mobile-store.webp', label: 'Mobile storefront', alt: 'Shopping navigation, product search and the storefront on a phone.' },
+    ],
     title: 'TheeLocalGuy',
     type: 'Multi-vendor marketplace',
     role: 'Full-stack development',
@@ -91,6 +97,13 @@ export const projects = [
   },
   {
     id: 'stayease',
+    screenshotNote: 'App preview with sample listings',
+    screens: [
+      { file: 'welcome.png', label: 'Welcome', alt: 'Light and dark versions of the rental app welcome screen.' },
+      { file: 'student-housing.png', label: 'Student housing', alt: 'Search, filters and student accommodation listings in both themes.' },
+      { file: 'property-details.png', label: 'Property details', alt: 'Property photos, rental costs, amenities and the save action.' },
+      { file: 'landlord.png', label: 'Landlord dashboard', alt: 'Published listings, drafts and asking rent for sample properties.' },
+    ],
     title: 'StayEase',
     type: 'Rental app',
     role: 'Mobile development',
@@ -103,6 +116,13 @@ export const projects = [
   },
   {
     id: 'inventory',
+    screenshotNote: 'App preview with sample orders',
+    screens: [
+      { file: 'today.png', label: 'Daily dashboard', alt: 'Today’s deliveries, pending production and print tasks for sample orders.' },
+      { file: 'inventory.png', label: 'Stock by size', alt: 'Available and reserved garments grouped by product, colour and size.' },
+      { file: 'bulk-stock.png', label: 'Bulk entry', alt: 'Adding multiple garment sizes and quantities in one form.' },
+      { file: 'production.png', label: 'Production & delivery', alt: 'Print, embroidery and delivery status for each garment in a sample order.' },
+    ],
     title: 'The Word Inventory',
     type: 'Stock & order management',
     role: 'Full-stack development',
@@ -115,6 +135,10 @@ export const projects = [
   },
   {
     id: 'hiring',
+    screenshotNote: 'Archived project screen',
+    screens: [
+      { file: 'hiring.png', label: 'Candidate registration', alt: 'The Inspired Testing registration form before any candidate details are entered.' },
+    ],
     title: 'HiredByInspired',
     type: 'Candidate assessment',
     role: 'Testing & development',
@@ -126,6 +150,10 @@ export const projects = [
   },
   {
     id: 'sports',
+    screenshotNote: 'Archived project screen',
+    screens: [
+      { file: 'sports.webp', label: 'Sports storefront', alt: 'TjoVtjo Sports home screen with football boots and featured products.' },
+    ],
     title: 'TjoVtjo Sports',
     type: 'E-commerce store',
     role: 'Full-stack development',
@@ -137,7 +165,11 @@ export const projects = [
   },
   {
     id: 'cleaning',
-    title: 'Mothokwa Cleaning Services',
+    screenshotNote: 'Development preview',
+    screens: [
+      { file: 'mothokwa.webp', label: 'Homepage', alt: 'Mothokwa cleaning services introduction with quote and service buttons.' },
+    ],
+    title: 'Mothokwa Cleaning & Projects',
     type: 'Business website',
     role: 'Web design & development',
     description: 'A responsive service directory that helps potential customers find the right cleaning service and make an enquiry.',
@@ -149,6 +181,7 @@ export const projects = [
 ]
 
 export const education = [
+  { institution: 'IIE Rosebank College', qualification: 'Diploma in Information Technology – Software Development', period: 'Feb 2026 – Present' },
   { institution: 'University of Johannesburg', qualification: 'Advanced Diploma in Business Management', period: '2023 – 2024' },
   { institution: 'University of Johannesburg', qualification: 'Diploma in Small Business Management', period: '2018 – 2022' },
 ]
@@ -157,11 +190,12 @@ export const certifications = [
   { issuer: 'SASTQB', title: 'ISTQB Certified Tester Foundation Level', date: 'April 2024' },
   { issuer: 'Microsoft', title: 'Azure Data Fundamentals (DP-900)', date: 'May 2024' },
   { issuer: 'Microsoft', title: 'Azure Fundamentals (AZ-900)', date: 'May 2024' },
-  { issuer: 'Dynamic DNA', title: 'Systems Development (NQF Level 4)' },
+  { issuer: 'Microsoft', title: 'Power Platform Fundamentals (PL-900)', date: 'November 2023' },
+  { issuer: 'Dynamic DNA and MICT SETA', title: 'Systems Development (NQF Level 4)', date: 'Sep 2023 – Aug 2024' },
 ]
 
 export const faqs = [
   { question: 'What roles are you open to?', answer: 'I’m interested in software development, test engineering, QA and automation roles, especially on teams where developers and testers work closely together.' },
   { question: 'Do you take on freelance work?', answer: 'Yes. I’m open to building web applications, improving existing products and testing key workflows. Send me a brief description of the project and your timeline on LinkedIn.' },
-  { question: 'Where are you based?', answer: 'I’m in Johannesburg, South Africa (UTC+2). I’m open to discussing on-site, hybrid and remote opportunities.' },
+  { question: 'Where are you based?', answer: 'I’m in Roodepoort, Gauteng, South Africa (UTC+2). I’m open to discussing on-site, hybrid and remote opportunities.' },
 ]

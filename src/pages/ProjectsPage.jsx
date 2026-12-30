@@ -16,7 +16,7 @@ function ProjectsPage() {
   return (
     <>
       <Seo title="Projects" description="Explore my work on online stores, rental apps, business tools and candidate assessments." />
-      <PageHero title="Projects" description="Open a project to see what I contributed and how I check that it works." />
+      <PageHero title="Projects" description="Explore the screens, see what I built and find out how I test it." />
       <Container className="project-index">
         <div className="project-toolbar">
           <div className="filters" role="group" aria-label="Filter projects">
@@ -30,7 +30,7 @@ function ProjectsPage() {
         </div>
         <p className="sr-only" role="status">{visible.length} matching projects</p>
         <div className="project-grid">
-          {visible.map(project => <ProjectCard key={project.id} project={project} />)}
+          {visible.map(project => <ProjectCard key={project.id} project={project} showScreenshot />)}
         </div>
         {!visible.length && (
           <div className="empty">

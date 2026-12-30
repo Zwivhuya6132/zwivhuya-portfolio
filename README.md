@@ -44,12 +44,15 @@ src/
 
 Update portfolio content in `src/data/index.js`. Keep both versions of the CV in `public/` in sync with career changes.
 
+The project galleries load real app screenshots from `public/images/projects/`. Use the first screenshot as the project card preview. For private systems, capture only sample data. Label archived and development captures in the project data.
+
 The homepage SVG frames the existing studio photo using a custom path. If you replace the image, adjust the path in `src/components/Portrait.jsx` to match. The About page displays the full photograph. The contact page links directly to LinkedIn and needs no backend.
 
 ## Checks before publishing
 
 - Test each route on desktop and mobile, toggle the theme, and reload to check persistence.
 - Search by technology, filter by category, clear an empty result and open each project. Check that Escape closes the dialog and restores focus.
+- Open a screenshot, zoom in, and browse with swipes or the left and right arrow keys. Check that Escape returns to the project.
 - Download the CV and check the professional profile links. Confirm that private projects have no admin or repository links.
 - Run `npm ci` and `npm run build` to reproduce the Pages build.
 

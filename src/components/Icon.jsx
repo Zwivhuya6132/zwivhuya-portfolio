@@ -1,4 +1,9 @@
 const paths = {
+  gallery: <><rect x="3" y="3" width="18" height="18" rx="3" /><circle cx="9" cy="9" r="2" /><path d="m5 20 9-9 7 7" /></>,
+  expand: <path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" />,
+  previous: <path d="m15 6-6 6 6 6" />,
+  next: <path d="m9 6 6 6-6 6" />,
+  minus: <path d="M4 12h16" />,
   diagonal: <path d="M5 19 19 5m-12 0h12v12" />,
   down: <path d="M12 3v17m-7-7 7 7 7-7" />,
   menu: <path d="M2 8h20M2 16h20" />,

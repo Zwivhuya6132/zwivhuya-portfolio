@@ -1,46 +1,78 @@
 Zwivhuya Davhana
-Software Developer & Test Engineer
-Johannesburg, South Africa
+Software Test Engineer, Gaming Systems and Quality Assurance
+Roodepoort, Gauteng, South Africa     +27 78 568 3557     zwivhuyadavhana6132@gmail.com
+zwivhuya6132.github.io/zwivhuya-portfolio/     linkedin.com/in/zwivhuya-davhana-474210161
 
-LinkedIn: https://www.linkedin.com/in/zwivhuya-davhana-474210161/
-GitHub: https://github.com/Zwivhuya6132
-Portfolio: https://zwivhuya6132.github.io/zwivhuya-portfolio/
+Professional Summary
+ISTQB-certified software test engineer specialising in iGaming and land-based gaming systems. Tests regulatory compliance and investigates defects at Gaming Laboratories International. Previously automated browser tests with Java and Selenium at Inspired Testing.
 
-I build web and mobile apps for retailers, landlords and tenants. As an ISTQB-certified tester, I’ve worked on gaming compliance, test automation and candidate assessment software.
+Professional Experience
 
-EXPERIENCE
-Test Engineer I | Gaming Laboratories International | 2025 - 2026
-Tested iGaming and land-based games against technical and regulatory requirements. Designed and ran test scenarios, documented defects and prepared reports for compliance reviews.
+Test Engineer I
+Gaming Laboratories International (GLI), April 2025 – Present
+• Test iGaming software and land-based gaming systems against technical specifications and regulatory requirements.
+• Run functional, regression and compliance tests. Compare actual results with the expected behaviour in each test case.
+• Investigate defects and document steps to reproduce them, expected results and supporting evidence for compliance reviews.
+• Test gaming equipment in casinos and record the procedures and results for review.
 
-Software Tester & Automation Intern | Inspired Testing | 2023 - 2025
-Wrote manual test cases and automated browser checks with Java and Selenium. Tested candidate assessments on HiredByInspired and developed new features in Node.js.
+Automation Tester
+Inspired Testing, placed at Telesure Holdings, September 2021 – March 2025
+• Developed and ran automated test scripts for the GIT SQA and C&R projects.
+• Used Java and Selenium to automate browser checks and investigate failed tests.
+• Worked with developers to reproduce defects and document how to trigger them.
+• Tracked changes to test scripts in Git and shared fixes with the team.
 
-Systems Development Learner | Dynamic DNA | 2023 - 2024
-Practised programming, database design and software testing on web projects.
+Full-Stack Web Development Learner
+Sci-Bono Discovery Centre, February 2021 – June 2022
+• Built web applications with PHP, JavaScript and MySQL. Connected web forms to application logic and database queries.
 
-Full-Stack Web Development Learner | Sci-Bono Discovery Centre
-Built web applications with PHP, JavaScript, React and MySQL.
+Technical Skills
+Testing – Test planning, test case design, test execution, manual testing, exploratory testing, integration testing, end-to-end testing, cross-browser testing and defect reporting
+Automation and API testing – Selenium, JUnit, Cypress, Jest, Postman, REST APIs and JSON
+Programming – Java, C++, C#, Python, PHP, JavaScript and SQL
+Databases – MySQL, PostgreSQL, MongoDB, SQL queries and database testing
+Tools and methods – Jira, Git, GitHub, Bitbucket, Trello, Agile and Scrum
 
-SELECTED PROJECTS
-TheeLocalGuy | PHP, MySQL, JavaScript
-Built a marketplace for local brands. Vendors manage product listings, while shoppers browse across brands, add items to a basket and check out.
+Education
 
-StayEase | Flutter, Dart
-Developed a rental app preview for tenants to compare homes and save favourites. Landlords can draft listings with photos, rent and amenities.
+Diploma in Information Technology – Software Development
+IIE Rosebank College, February 2026 – Present
+Majors in programming and databases.
 
-The Word Inventory | PHP, MySQL, JavaScript
-Created a tool for staff to reserve garments by size and colour, track embroidery and printing, and record payments and deliveries for each order.
+Systems Development, NQF Level 4
+Dynamic DNA and MICT SETA, September 2023 – August 2024
+Training in systems development, mobile development and test automation.
 
-TECHNICAL SKILLS
-Testing: Manual, functional, regression and API testing, test case design, Selenium, TestNG
-Development: Java, Spring Boot, PHP, JavaScript, React, Node.js, Flutter, Dart, MySQL
-Tools: Git, GitHub, Maven, IntelliJ IDEA, VS Code
+Diploma in Small Business Management
+University of Johannesburg, February 2018 – June 2022
 
-CERTIFICATIONS
-ISTQB Certified Tester Foundation Level (CTFL) | SASTQB | Apr 2024
-Azure Fundamentals (AZ-900) and Azure Data Fundamentals (DP-900) | Microsoft | May 2024
-Systems Development, NQF Level 4 | Dynamic DNA
+Certifications
+• ISTQB Certified Tester Foundation Level (CTFL), April 2024
+• Microsoft Azure Data Fundamentals (DP-900), May 2024
+• Microsoft Azure Fundamentals (AZ-900), May 2024
+• Microsoft Power Platform Fundamentals (PL-900), November 2023
 
-EDUCATION
-Advanced Diploma in Business Management | University of Johannesburg | 2023 - 2024
-Diploma in Small Business Management | University of Johannesburg | 2018 - 2022
+Selected Projects
+
+TheeLocalGuy
+Built a multi-vendor marketplace for South African brands using PHP, MySQL and JavaScript. Checked how pending payments affect order history and stock reservations.
+
+The Word Inventory
+Developed a stock and order system that tracks garment sizes, production stages and payments. Enabled staff to record printing and embroidery before assigning an item to a customer.
+
+StayEase
+Built a Flutter rental app preview for students, tenants and landlords. Renters can compare listings and save favourites. Landlords can draft listings with photos, prices and amenities.
+
+HiredByInspired
+Designed test cases for online assessments and helped develop features in Node.js.
+
+Additional Technical Training
+• Test Automation University, Java API Path and Java Web UI Path, February 2024
+• Power Learn Project, Full-Stack Software Development, February 2024
+• Udemy, Node.js, Express and MongoDB
+• Udemy, Web Development Bootcamp
+• Udemy, React Full-Stack Development
+
+Development Tools
+HTML, CSS, React, Node.js, Flutter, Dart, Visual Studio Code and IntelliJ IDEA
+github.com/Zwivhuya6132

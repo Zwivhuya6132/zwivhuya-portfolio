@@ -155,7 +155,7 @@ dialog::backdrop { background: #0f0f0bb8; }
 .tags > span { font-size: .83rem; padding: 5px 11px; border: 1px solid var(--rule); border-radius: 5px; font-weight: 500; }
 
 /* Experience, education and contact */
-.timeline article { border-top: 1px solid var(--rule); display: grid; grid-template-columns: .55fr 1.25fr 1.65fr; gap: 22px; padding: 32px 0; }
+.timeline article { border-top: 1px solid var(--rule); display: grid; grid-template-columns: minmax(170px,.72fr) 1.13fr 1.58fr; gap: 22px; padding: 32px 0; }
 .timeline article:last-child { padding-bottom: 0; }
 .timeline .eyebrow, .credentials .eyebrow { color: var(--muted); letter-spacing: .02em; margin-top: 4px; white-space: nowrap; }
 .company, .credentials article p { color: var(--muted); margin-top: 7px; line-height: 1.4; }
@@ -308,4 +308,92 @@ footer { border-top: 1px solid var(--rule); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::after, *::before { transition: none !important; }
+}
+
+/* Project index and on-demand screenshot galleries */
+.project-type, .shot-count, .gallery-bar, .stepper, .viewer-toolbar, .viewer-bottom {
+  display: flex; align-items: center; gap: 8px;
+}
+.project-type, .gallery-bar { justify-content: space-between; }
+.shot-count { gap: 5px; font: 500 .78rem var(--font-mono); }
+.shot-cover {
+  aspect-ratio: 5 / 3; display: grid; place-items: center; padding: 5% 6%;
+  background: var(--mat); position: relative; isolation: isolate;
+}
+.cover-marketplace { --mat: #c6dfd8; }
+.cover-stayease { --mat: #dcd4fc; }
+.cover-inventory { --mat: #e4d7bc; }
+.cover-sports { --mat: #cdcfd5; }
+.cover-hiring { --mat: #dde4aa; }
+.cover-cleaning { --mat: #c6d9ed; }
+.gallery-stage, .viewer-stage { container-type: size; }
+.screenshot { display: block; width: fit-content; overflow: hidden; }
+.screenshot img { width: auto; height: auto; max-width: 100cqw; max-height: 100cqh; display: block; }
+.shot-cover img { max-width: 100%; max-height: none; }
+.shot-cover .screenshot {
+  position: absolute; max-width: 88%; max-height: 86%;
+  box-shadow: 0 10px 23px -9px #1c1c2240, 0 1px 4px #12111612;
+  border-radius: 4px; transition: transform .28s ease-out;
+}
+.cover-stayease .screenshot { max-width: 77%; max-height: 91%; border-radius: 7px; }
+.project-open:hover .shot-cover .screenshot { transform: scale(1.05); }
+/* Frame the homepage below the draft contact strip on this archived capture. */
+.screenshot.homepage-frame { clip-path: inset(7.25% 0 0); }
+.project-dialog { width: min(1110px, 94vw); max-height: 92svh; }
+.project-dialog .dialog-inner { padding: clamp(24px, 3vw, 40px); }
+.project-dialog h2 { margin: 10px 0 26px; padding-right: 31px; font-size: clamp(1.95rem, 3.5vw, 2.9rem); }
+.project-detail { display: grid; grid-template-columns: 1.38fr 1fr; gap: clamp(24px,3vw,42px); }
+.project-copy p { color: var(--muted); font-size: 1rem; line-height: 1.56; }
+.project-copy h3 { font-size: 1.14rem; margin-top: 19px; }
+.project-copy .tags { margin-top: 14px; }
+.project-copy .text-link { margin-top: 15px; }
+.gallery { min-width: 0; }
+.gallery-stage {
+  width: 100%; background: var(--tint); border: 1px solid var(--rule); border-radius: 10px;
+  position: relative; display: grid; place-items: center; height: clamp(310px, 47vh, 445px); cursor: zoom-in;
+}
+.gallery-stage .screenshot { border-radius: 8px; }
+.expand-shot { position: absolute; bottom: 10px; right: 10px; display: grid; place-items: center;
+  background: var(--ink); color: var(--paper); width: 35px; height: 35px; border-radius: 7px; box-shadow: 0 2px 8px #0002; }
+.gallery-stage:hover .expand-shot { background: var(--accent); color: #171713; }
+.gallery-bar { padding-block: 12px; }
+.gallery-bar strong { font-size: .96rem; letter-spacing: -.02em; font-weight: 620; }
+.gallery-bar small { display: block; margin-top: 2px; color: var(--muted); font-size: .8rem; }
+.stepper { font: 500 .8rem var(--font-mono); white-space: nowrap; }
+.stepper .icon-btn { border: 1px solid var(--rule); }
+.stepper .icon-btn:hover { background: var(--ink); color: var(--paper); }
+.viewer {
+  position: fixed; inset: 0; width: 100%; height: 100dvh; margin: 0; max-height: none; max-width: none;
+  border-radius: 0; background: #181815; color: #faf9f6; --rule: #686863; --ink: #faf9f6; --paper: #181815; --tint: #333330;
+}
+.viewer-inner { height: 100%; display: grid; grid-template-rows: auto minmax(0,1fr) auto; }
+.viewer-toolbar { padding: 12px 20px; font-weight: 520; }
+.viewer-toolbar span { margin-right: auto; }
+.viewer-stage { position: relative; display: grid; grid-template: minmax(0,1fr) / minmax(0,1fr); overflow: auto; }
+.viewer-stage > button { width: 100%; height: 100%; position: relative; display: grid; place-items: center; cursor: zoom-in; }
+.viewer-stage > button:focus-visible { outline-offset: -4px; }
+.viewer-stage.zoomed { display: block; }
+.viewer-stage.zoomed > button { display: block; width: max-content; min-width: 100%; min-height: 100%; height: auto; cursor: zoom-out; }
+.viewer-stage.zoomed .screenshot { margin: auto; }
+.viewer-stage.zoomed img { max-width: none; max-height: none; width: min(220cqw, calc(220cqh * var(--aspect))); }
+.viewer-bottom { justify-content: center; padding: 12px 20px; min-height: 55px; }
+@media (max-width: 940px) {
+  .project-detail { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .project-dialog { width: min(665px,94vw); }
+  .gallery-stage { height: clamp(240px, 56vw, 408px); }
+}
+@media (max-width: 600px) {
+  .project-dialog .dialog-inner { padding: 23px 17px; }
+  .project-dialog .dialog-close { top: 10px; right: 8px; }
+  .project-dialog .eyebrow { margin-right: 10px; font-size: .64rem; }
+  .project-dialog h2 { margin: 14px 0 16px; padding: 0; font-size: clamp(1.65rem, 7.5vw, 2.2rem); }
+  .gallery-stage { height: clamp(207px, 62vw, 315px); }
+  .gallery-stayease .gallery-stage { height: min(90vw, 43svh); }
+  .gallery-bar strong { font-size: .9rem; }
+  .gallery-bar small { font-size: .75rem; }
+  .stepper { font-size: .75rem; gap: 6px; }
+  .stepper .icon-btn { width: 38px; height: 38px; }
+  .viewer-toolbar { padding: 10px 12px; font-size: .87rem; }
+  .project-type { font-size: .91rem; }
+  .location-bar .location { flex-wrap: wrap; }
 }
